@@ -1,0 +1,22 @@
+document.getElementById("form-login").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const email = document.getElementById("email").value.trim();
+  const senha = document.getElementById("senha").value;
+
+  if (!email || !senha) {
+    alert("Preencha todos os campos.");
+    return;
+  }
+
+  const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+  const usuario = usuarios.find(u => u.email === email && u.senha === senha);
+
+  if (usuario) {
+    localStorage.setItem("usuarioLogado", JSON.stringify(usuario));
+    alert(`Bem-vinda, ${usuario.nome}!`);
+    window.location.href = "../index.html";
+  } else {
+    alert("E-mail ou senha inválidos.");
+  }
+});

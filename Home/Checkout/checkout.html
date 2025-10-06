@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Prime - Checkout</title>
+
+  <!-- Estilo local da pasta Checkout -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand logo" href="../index.html">DevOps Prime</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="../Produtos/produto.html">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link" href="../Carrinho/carrinho.html">Carrinho</a></li>
+            <li class="nav-item"><a class="nav-link" href="../Login/login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="../Cadastro/cadastro.html">Cadastro</a></li>
+            <li class="nav-item"><a class="nav-link" href="../Admin/admin.html">Admin</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mt-5">
+    <h1>Finalizar Compra</h1>
+
+    <form id="form-checkout" class="mt-4">
+      <div class="mb-3">
+        <label for="nome" class="form-label">Nome Completo</label>
+        <input type="text" id="nome" class="form-control" required />
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" id="email" class="form-control" required />
+      </div>
+      <div class="mb-3">
+        <label for="endereco" class="form-label">Endereço</label>
+        <input type="text" id="endereco" class="form-control" required />
+      </div>
+      <div class="mb-3">
+        <label for="pagamento" class="form-label">Forma de Pagamento</label>
+        <select id="pagamento" class="form-select" required>
+          <option value="">Selecione</option>
+          <option value="pix">PIX</option>
+          <option value="cartao">Cartão de Crédito</option>
+          <option value="boleto">Boleto</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Confirmar Pedido</button>
+    </form>
+
+    <section class="mt-5">
+      <h2>Resumo da Compra</h2>
+      <div id="resumo-carrinho" class="row mt-3"></div>
+      <h3 id="total" class="mt-4 text-end"></h3>
+    </section>
+  </main>
+
+  <footer class="text-center mt-5">
+    <p>&copy; 2025 DevOps Prime. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script local da pasta Checkout -->
+  <script src="checkout.js"></script>
+</body>
+</html>

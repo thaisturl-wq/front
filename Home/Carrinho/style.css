@@ -1,0 +1,17 @@
+#lista-carrinho .card {
+  background-color: #1c1c2b;
+  border: 1px solid #00f6ff;
+  color: #f0f0f0;
+}
+
+#lista-carrinho .card img {
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+#total {
+  color: #00f6ff;
+  font-size: 1.3rem;
+}

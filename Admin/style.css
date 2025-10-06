@@ -1,0 +1,22 @@
+form {
+  background-color: #1c1c2b;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 246, 255, 0.2);
+}
+
+form label {
+  color: #00f6ff;
+}
+
+form input {
+  background-color: #0d0d1a;
+  color: #f0f0f0;
+  border: 1px solid #4f4f8e;
+}
+
+#lista-produtos .card {
+  background-color: #1c1c2b;
+  border: 1px solid #00f6ff;
+  color: #f0f0f0;
+}
